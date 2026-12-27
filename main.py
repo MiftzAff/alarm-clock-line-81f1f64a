@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Writes one half-asleep line spoken to an alarm clock to /output/entry.txt.
 
-The bargain only a person at 7:00 a.m. would offer: nine more minutes
-in exchange for an entirely new personality, with a deadline attached.
+Push line chosen from 48 fresh variants by tournament vs the bombed
+blind line and generic controls: the optimist who set the alarm last
+night no longer lives here.
 """
 
 import os
 
 LINE = (
-    "Nine more minutes. By 7:09 I'll be a new person — showered, "
-    "employed, and emotionally available to forgive you."
+    "Please lower your voice; the optimist who set you last night "
+    "no longer lives here."
 )
 
 
